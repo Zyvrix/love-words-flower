@@ -13,13 +13,9 @@ npm run dev            # dev server only
 npm run build:single   # one self-contained HTML file in dist-single/
 ```
 
-## GitHub Pages
+## Deploy
 
-The site is deployed automatically when changes are pushed to `main`:
-
-<https://zyvrix.github.io/love-words-flower/>
-
-The GitHub Actions workflow builds the Vite app and publishes `dist/` to GitHub Pages.
+This Vite project can be deployed on Vercel by importing the GitHub repository. Use `npm run build` as the build command and `dist` as the output directory.
 
 There's no on-screen UI. After the 30-second sequence you can drag to orbit and scroll to zoom. Press **R** to replay.
 Dev-only URL helpers: `?seek=18&pause` freezes a moment, and `&view=radius,azimuth,elevation,targetY` sets the camera.
